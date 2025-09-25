@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/**/*",
+    "examples/**/*",
+    "*.config.ts",
+    "*.config.js",
+    "*.config.cjs",
+    "*.config.mjs",
+    "vitest.setup.ts"
+  ],
+  "exclude": []
+}
